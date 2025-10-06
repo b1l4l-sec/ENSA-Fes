@@ -26,6 +26,6 @@ Ces membres ont collaboré pour créer un espace de partage de connaissances de 
 
 ## Contact
 
-Pour toute question ou suggestion, n'hésitez pas à nous contacter à l'adresse suivante : [votre-email@example.com]
+Pour toute question ou suggestion, n'hésitez pas à nous contacter à l'adresse suivante : [lbienbilal@gmail.com]
 
 Merci d'utiliser la **Bibliothèque ENSAF** et bonne chance dans vos études !
