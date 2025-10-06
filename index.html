@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENSA - Fès Courses</title>
+    <link rel="icon" href="images/class.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!-- Loader -->
+  <div class="loader-wrapper">
+    <div class="loader"></div>
+  </div>
+    
+    <div class="theme-toggle">
+        <button id="themeToggle" aria-label="Toggle theme">
+            <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+    </div>
+
+    <div class="search-bar">
+        <input type="search" placeholder="Rechercher..." id="searchInput">
+        <svg xmlns="http://www.w3.org/2000/svg" class="search-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+    </div>
+
+    <div class="hero">
+        <div class="hero-content">
+          <div class="logo-container bounce">
+            <img src="images/ensaf-bib.png" alt="ENSAF" class="ensaf-logo">
+            <div class="logo-glow"></div>
+          </div>
+          <h1 class="hero-title">
+            <span class="title-line">Bibliothèque des Cours</span>
+            <span class="title-line">ENSAF</span>
+          </h1>
+          <p class="hero-description">
+            Plateforme centrale d'accès à tous les ressources pédagogiques, supports de cours,
+            et documents académiques de l'École Nationale des Sciences Appliquées.
+          </p>
+          <a href="#container" class="scroll-indicator" aria-label="Voir les cours disponibles">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 5v14M19 12l-7 7-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </a>
+        </div>
+        <div class="hero-particles"></div>
+      </div>
+
+    <div class="container" id="container">
+        <div class="feature-cards">
+            <a href="https://zaikoss.github.io/CP1-ENSAF-WEBSITE/" target="_blank">
+              <div class="card" style="background-image: url('https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=800&q=80')">
+                  <div class="card-content">
+                      <h2>CP1 - Première Année</h2>
+                      <p>Formation fondamentale en sciences de l'ingénieur. Acquisition des bases en mathématiques, physique et informatique pour bâtir des compétences solides.</p>
+                  </div>
+              </div>
+            </a>
+            <a href="https://b212m.github.io/CP2/" target="_blank">
+              <div class="card" style="background-image: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80')">
+                  <div class="card-content">
+                      <h2>CP2 - Deuxième Année</h2>
+                      <p>Approfondissement des connaissances scientifiques et techniques avec des projets appliqués. Préparation aux spécialités d'ingénierie et au monde professionnel.</p>
+                  </div>
+              </div>
+            </a>
+        </div>
+
+        <div class="flowing-cards" id="flowingCards"></div>
+
+        <div class="about-section">
+            <h2>Notre Équipe</h2>
+            <div class="partners" id="partners"></div>
+        </div>
+
+        <div class="contact-section">
+            <h2>Contactez-nous</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" required></textarea>
+                </div>
+                <button type="submit">Envoyer</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="gif-circle">
+                <img src="images/japoni.gif" alt="Japoni Family Logo" class="japoni-logo">
+            </div>
+                <div class="footer-text">
+                    <h3>ENSAF Bibliothèque</h3>
+                    <p>La référence pour les étudiants de l'ENSA Fès</p>
+                </div>
+            </div>
+            
+            <div class="footer-community">
+                <h4>Rejoignez notre communauté</h4>
+                <a href="https://discord.gg/bVwqg3Q6" target="_blank" class="discord-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19.27 5.33C17.94 4.71 16.5 4.26 15 4a.09.09 0 0 0-.07.03c-.18.33-.39.76-.53 1.09a16.09 16.09 0 0 0-4.8 0c-.14-.34-.35-.76-.54-1.09-.01-.02-.04-.03-.07-.03-1.5.26-2.93.71-4.27 1.33-.01 0-.02.01-.03.02-2.72 4.07-3.47 8.03-3.1 11.95 0 .02.01.04.03.05 1.8 1.32 3.53 2.12 5.24 2.65.03.01.06 0 .07-.02.4-.55.76-1.13 1.07-1.74.02-.04 0-.08-.04-.09-.57-.22-1.11-.48-1.64-.78-.04-.02-.04-.08-.01-.11.11-.08.22-.17.33-.25.02-.02.05-.02.07-.01 3.44 1.57 7.15 1.57 10.55 0 .02-.01.05-.01.07.01.11.09.22.17.33.26.04.03.04.09-.01.11-.52.31-1.07.56-1.64.78-.04.01-.05.06-.04.09.32.61.68 1.19 1.07 1.74.03.01.06.02.09.01 1.72-.53 3.45-1.33 5.25-2.65.02-.01.03-.03.03-.05.44-4.53-.73-8.46-3.1-11.95-.01-.01-.02-.02-.04-.02zM8.52 14.91c-1.03 0-1.89-.95-1.89-2.12 0-1.17.84-2.13 1.89-2.13 1.06 0 1.9.96 1.89 2.13 0 1.17-.84 2.12-1.89 2.12zm6.97 0c-1.03 0-1.89-.95-1.89-2.12 0-1.17.84-2.13 1.89-2.13 1.06 0 1.9.96 1.89 2.13 0 1.17-.83 2.12-1.89 2.12z"/>
+                    </svg>
+                    <span>Discord Japoni Family</span>
+                </a>
+                <p class="community-description">
+                    Rejoignez notre serveur Discord dynamique où les étudiants de l'ENSA Fès partagent des connaissances,
+                    s'entraident et créent des liens forts. Une communauté bienveillante et motivée !
+                </p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Liens rapides</h4>
+                <ul>
+                    <li><a href="#featureCards">Programmes d'études</a></li>
+                    <li><a href="#flowingCards">Spécialités</a></li>
+                    <li><a href="#partners">Notre équipe</a></li>
+                    <li><a href="#contactForm">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© <span id="currentYear"></span> Tous droits réservés | <strong>Japoni Family</strong> - ENSAF Student.</p>
+        </div>
+    </footer>
+
+    <!-- Floating PDF Button -->
+    <button id="pdfButton" class="pdf-button" aria-label="Download PDFs">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
+    </button>
+
+    <!-- PDF Modal -->
+    <div id="pdfModal" class="pdf-modal">
+        <div class="pdf-modal-content">
+            <div class="pdf-modal-header">
+                <h2>les 11 filières</h2>
+                <button class="close-button" aria-label="Close modal">×</button>
+            </div>
+            <div class="pdf-list"></div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
